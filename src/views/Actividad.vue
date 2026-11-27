@@ -55,7 +55,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Las estrategias de exhibición buscan presentar los productos de manera atractiva para captar la atención del consumidor y favorecer la compra.',
+            ' Las estrategias de exhibición buscan presentar los productos de manera atractiva para captar la atención del consumidor y favorecer la compra.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -88,7 +88,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La promoción visual utiliza recursos gráficos y publicitarios para comunicar mensajes comerciales.',
+            ' La promoción visual utiliza recursos gráficos y publicitarios para comunicar mensajes comerciales.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -120,7 +120,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! El merchandising busca aumentar la visibilidad de los productos y estimular las ventas.',
+            ' El merchandising busca aumentar la visibilidad de los productos y estimular las ventas.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -154,7 +154,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Los elementos informativos facilitan la comunicación de características, beneficios y promociones.',
+            ' Los elementos informativos facilitan la comunicación de características, beneficios y promociones.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -187,7 +187,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Los afiches, pendones y carteles son recursos ampliamente utilizados en exhibiciones comerciales.',
+            ' Los afiches, pendones y carteles son recursos ampliamente utilizados en exhibiciones comerciales.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -220,7 +220,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Los elementos visuales fortalecen el atractivo de la vitrina y favorecen la experiencia de compra.',
+            ' Los elementos visuales fortalecen el atractivo de la vitrina y favorecen la experiencia de compra.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -253,7 +253,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Los servicios logísticos internos facilitan el montaje, organización y mantenimiento de exhibiciones.',
+            ' Los servicios logísticos internos facilitan el montaje, organización y mantenimiento de exhibiciones.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -287,7 +287,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! Los servicios logísticos externos complementan las actividades de exhibición mediante proveedores especializados.',
+            ' Los servicios logísticos externos complementan las actividades de exhibición mediante proveedores especializados.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -320,7 +320,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! El apoyo logístico permite implementar adecuadamente los elementos de exhibición.',
+            ' El apoyo logístico permite implementar adecuadamente los elementos de exhibición.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -352,7 +352,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La exhibición horizontal ubica los productos en una misma línea visual para facilitar la comparación.',
+            ' La exhibición horizontal ubica los productos en una misma línea visual para facilitar la comparación.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -384,7 +384,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
+            ' La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -416,7 +416,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
+            ' La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -448,7 +448,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
+            ' La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -480,7 +480,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
+            ' La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -512,7 +512,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
+            ' La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -544,7 +544,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
+            ' La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -577,7 +577,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
+            ' La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -611,7 +611,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
+            ' La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -644,7 +644,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
+            ' La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -678,7 +678,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
+            ' La respuesta corresponde a los conceptos desarrollados en el componente Estrategias de exhibición.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },

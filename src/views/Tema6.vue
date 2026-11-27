@@ -213,7 +213,7 @@
               .col-lg-8.order-1.order-md-1.order-lg-2.p-4.p-lg-3
                 p(data-aos="fade-left").mb-4.text-white Se invita al pódcast “Comunicación visual”, estrategias de <em>marketing</em> y mercadeo visual aplicados al posicionamiento de marcas y exhibición comercial.
                 TarjetaAudio.color-acento-contenido.bg-color-white.mb-3(
-                  texto="Comunicación visual"
+                  texto="La comunicación y el mercadeo visual como estrategias de posicionamiento comercial"
                   tiempo
                   :audio="require('@/assets/curso/audio/2.mp3')"
                 )

@@ -206,7 +206,7 @@
               .col-lg-8.order-1.order-md-1.order-lg-2.p-4.p-lg-3
                 p(data-aos="fade-left").mb-4.text-white Se invita al siguiente pódcast “Percepción visual”, sobre comportamiento del consumidor y estímulos visuales aplicados a estrategias comerciales y puntos de venta.
                 TarjetaAudio.color-acento-contenido.bg-color-white.mb-3(
-                  texto="Percepción visual"
+                  texto="La percepción visual como estrategia comercial en los puntos de venta"
                   tiempo
                   :audio="require('@/assets/curso/audio/1.mp3')"
                 )
